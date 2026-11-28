@@ -81,7 +81,7 @@ Como todo o projeto é escrito exclusivamente em C, não há integração com ou
 
 ## Vídeo de apresentação
 
-- [Assista ao vídeo de apresentação do projeto](<link do video>)
+- [Assista ao vídeo de apresentação do projeto](https://docs.google.com/videos/d/1aOPHIl0QG-SHfhgNLd5V22u8UUm9cUEJaBlaffUn8Mw/play?usp=sharing)
 
 ## Integrantes
 
